@@ -1,6 +1,6 @@
 <h2>Opdracht</h2>
 Ontwerp en maak een component / website voor een bedrijf en presenteer het resultaat.
-
+<br>
 Userstory 1: Er kunnen vragen worden gesteld aan een gebruiker over zijn / haar Mini. Zo kan er een
 advies worden gegeven over wanneer en in welke hoeveelheid wat voor producten aan het
 kind kunnen worden gegeven.
