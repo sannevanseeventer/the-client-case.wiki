@@ -12,6 +12,8 @@ Vini Mini heeft als missie om voedselallergie te voorkomen bij baby’s. Hiervoo
 
 <h2>Development Lifecycle</h2>
 <h3>Analyseren</h3>
+Na uitleg van de opdracht heb ik mij verdiept in de deelnemende opdrachtgevers. Vini Mini sprak mij gelijk erg aan, omdat ik iets persoonlijks heb meegemaakt rondom dit onderwerp. Na het lezen van de userstories was ik enthousiast en daarom heb ik gekozen voor Vini Mini. Om mij voor te bereiden op de briefing heb ik vooraf vragen bedacht om een zo duidelijk mogelijke beeld te krijgen van de opdracht en wat Vini Mini van mij verwacht.    
+
 <h3>Ontwerpen<h3>
 <h3>Bouwen<h3>
 <h3>Integreren<h3>
