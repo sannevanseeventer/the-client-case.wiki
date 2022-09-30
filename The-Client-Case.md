@@ -23,13 +23,19 @@ Ik ben begonnen met schetsen van de eerste pagina die tevoorschijn komt als je d
 <br>
 Vervolgens doorloopt de gebruiker de vragenlijst en kom je in een persoonlijke omgeving terecht met een dagboek/kalender. In dit dagboek staat precies wanneer je de allergenen aan jouw mini moet geven. Ook kan je zelf opmerkingen toevoegen, als er bijzonderheden zijn op de dag.
 Ik heb verschillende schetsen gemaakt voor het online dagboek. 
+
 <br>
+
 ![IMG_2704](https://user-images.githubusercontent.com/112857444/193223517-e3ad8e22-87bf-43b5-9cbc-9f7a2e33ef27.jpg)
+
 <br>
 Uit de vorige schetsen heb ik het design uitgekozen en uitgewerkt met meer details in een breakdownschets.
+
 <br>
+
 ![IMG_2705](https://user-images.githubusercontent.com/112857444/193223923-6cd7ffc0-d2a8-4366-920e-b568f50995da.jpg)
 ![IMG_2706](https://user-images.githubusercontent.com/112857444/193223932-1ed0d592-5ccf-4edc-acdb-05c3e11ccca4.jpg)
+
 <br>
 <h3>Bouwen<h3>
 <h3>Integreren<h3>
