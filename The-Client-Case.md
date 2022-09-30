@@ -18,6 +18,7 @@ Na uitleg van de opdracht heb ik mij verdiept in de deelnemende opdrachtgevers. 
 <h3>Ontwerpen</h3>
 Ik ben begonnen met schetsen van de eerste pagina die tevoorschijn komt als je de test/vragenlijst wilt doorlopen. 
 <br>
+<br>
 
 ![IMG_2703](https://user-images.githubusercontent.com/112857444/193224219-dc5e7671-ca34-4b3e-9529-d4c0ac56036b.jpg)
 
