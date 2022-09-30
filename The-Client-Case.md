@@ -18,7 +18,8 @@ Na uitleg van de opdracht heb ik mij verdiept in de deelnemende opdrachtgevers. 
 <h3>Ontwerpen</h3>
 Ik ben begonnen met schetsen van de eerste pagina die tevoorschijn komt als je de test/vragenlijst wilt doorlopen. 
 <br>
-![IMG_2703](https://user-images.githubusercontent.com/112857444/193222637-fa0b3a27-4633-4aa2-8342-af913f93b62b.jpg)
+![IMG_2703](https://user-images.githubusercontent.com/112857444/193224219-dc5e7671-ca34-4b3e-9529-d4c0ac56036b.jpg)
+
 
 Vervolgens doorloopt de gebruiker de vragenlijst en kom je in een persoonlijke omgeving terecht met een dagboek/kalender. In dit dagboek staat precies wanneer je de allergenen aan jouw mini moet geven. Ook kan je zelf opmerkingen toevoegen, als er bijzonderheden zijn op de dag.
 Ik heb verschillende schetsen gemaakt voor het online dagboek. 
