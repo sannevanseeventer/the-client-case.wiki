@@ -16,6 +16,20 @@ Vini Mini heeft als missie om voedselallergie te voorkomen bij baby’s. Hiervoo
 Na uitleg van de opdracht heb ik mij verdiept in de deelnemende opdrachtgevers. Vini Mini sprak mij gelijk erg aan, omdat ik iets persoonlijks heb meegemaakt rondom dit onderwerp. Na het lezen van de userstories was ik enthousiast en daarom heb ik gekozen voor Vini Mini. Om mij voor te bereiden op de briefing heb ik vooraf vragen bedacht om een zo duidelijk mogelijke beeld te krijgen van de opdracht en wat Vini Mini van mij verwacht.    
 
 <h3>Ontwerpen<h3>
+Ik ben begonnen met schetsen van de eerste pagina die tevoorschijn komt als je de test/vragenlijst wilt doorlopen. 
+<br>
+![IMG_2703](https://user-images.githubusercontent.com/112857444/193222637-fa0b3a27-4633-4aa2-8342-af913f93b62b.jpg)
+
+Vervolgens doorloopt de gebruiker de vragenlijst en kom je in een persoonlijke omgeving terecht met een dagboek/kalender. In dit dagboek staat precies wanneer je de allergenen aan jouw mini moet geven. Ook kan je zelf opmerkingen toevoegen, als er bijzonderheden zijn op de dag.
+Ik heb verschillende schetsen gemaakt voor het online dagboek. 
+<br>
+![IMG_2704](https://user-images.githubusercontent.com/112857444/193223517-e3ad8e22-87bf-43b5-9cbc-9f7a2e33ef27.jpg)
+
+Uit de vorige schetsen heb ik het design uitgekozen en uitgewerkt met meer details in een breakdownschets.
+<br>
+![IMG_2705](https://user-images.githubusercontent.com/112857444/193223923-6cd7ffc0-d2a8-4366-920e-b568f50995da.jpg)
+![IMG_2706](https://user-images.githubusercontent.com/112857444/193223932-1ed0d592-5ccf-4edc-acdb-05c3e11ccca4.jpg)
+ 
 <h3>Bouwen<h3>
 <h3>Integreren<h3>
 <h3>Testen</h3>
