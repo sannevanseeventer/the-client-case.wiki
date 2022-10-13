@@ -39,6 +39,18 @@ Uit de vorige schetsen heb ik het design uitgekozen en uitgewerkt met meer detai
 ![IMG_2706](https://user-images.githubusercontent.com/112857444/193223932-1ed0d592-5ccf-4edc-acdb-05c3e11ccca4.jpg)
 
 <br>
-<h3>Bouwen<h3>
-<h3>Integreren<h3>
+<h3>Bouwen</h3>
+Ik ben begonnen met het nabouwen van de site die al bestond. De huisstijl stond al vast, dus ik heb mijn best gedaan om de website bijna 1 op 1 te laten lijken op de echte site. Dit was eigenlijk al best een uitdaging, omdat ik dit voor het eerst deed. Uiteindelijk is het gelukt om een goede nav te maken en de icons toe te voegen. 
+
+Vervolgens ben ik bezig gegaan met de hero. Dit is het eerste wat de gebruiker ziet als je naar de pagina gaat. Ik wilde graag een plaatje met een tekst en button die linkt naar de testomgeving. Het plaatje is niet helemaal scherp, omdat ik niet het juiste bestand had. 
+
+In de testomgeving heb ik met Javascript een multistep een vragenlijst gemaakt. Dit was erg lastig en ben ook nog niet tevreden met het resultaat. De vragenlijst werkt in ieder geval wel en als je op de 'gereed' knop klikt, ga je uiteindelijk naar de pagina waar het product staat wat uit de test kwam. 
+
+Responsive maken van de site is helaas nog niet gelukt, ik moet hier iets meer tijd aan besteden om dit te begrijpen. 
+
+
+<h3>Integreren</h3>
+De site staat online op Github en kan worden bekeken. Mocht de opdrachtgever iets willen gebruiken is er hulp van de tweedejaars studenten die hier ervaring mee hebben. 
+
 <h3>Testen</h3>
+De website werkt. Ik heb meerdere klasgenoten gevraagd of mijn site probleemloos bekeken kon worden en dat was in alle gevallen zo. Wel is de site dus nog niet responsive. 
