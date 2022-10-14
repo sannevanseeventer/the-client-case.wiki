@@ -46,6 +46,13 @@ Vervolgens ben ik bezig gegaan met de hero. Dit is het eerste wat de gebruiker z
 
 In de testomgeving heb ik met Javascript een multistep een vragenlijst gemaakt. Dit was erg lastig en ben ook nog niet tevreden met het resultaat. De vragenlijst werkt in ieder geval wel en als je op de 'gereed' knop klikt, ga je uiteindelijk naar de pagina waar het product staat wat uit de test kwam. 
 
+De animatie waardoor de vragenlijst beweegt en slide heb ik met de volgende code gedaan:
+<br>
+<br>
+<img width="295" alt="Schermafbeelding 2022-10-14 om 12 31 59" src="https://user-images.githubusercontent.com/112857444/195826681-5b06e1e2-ae23-4d70-83e6-fdb23902530a.png">
+<br>
+<br>
+
 Responsive maken van de site is helaas nog niet gelukt, ik moet hier iets meer tijd aan besteden om dit te begrijpen. 
 
 
